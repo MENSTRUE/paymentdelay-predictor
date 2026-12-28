@@ -1,0 +1,19 @@
+{
+  "project": "Day 76 - PaymentDelay Predictor",
+  "task": "payment_delay_default_probability",
+  "seed": 42,
+  "smoke_test": false,
+  "device": "cuda",
+  "python_version": "3.13.16",
+  "torch_version": "2.11.0+cu130",
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-76-dataset/day76_paymentdelay_predictor",
+  "upstream_sources": {
+    "uci_default_credit_card_clients_350": "https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients",
+    "openml_credit_payment_default_42477": "https://www.openml.org/d/42477",
+    "openml_german_credit_31": "https://www.openml.org/d/31",
+    "openml_give_me_some_credit_45020": "https://www.openml.org/d/45020"
+  },
+  "mlp_epochs": 24,
+  "mlp_batch_size": 128,
+  "mlp_lr": 0.0015
+}

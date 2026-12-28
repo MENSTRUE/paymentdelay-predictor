@@ -1,0 +1,122 @@
+[
+  {
+    "path": "assets/diagrams/inference_pipeline.mmd",
+    "bytes": 221,
+    "sha256": "668883881ca493852542268c136a9cc65a7857dc7d0d56a9648ae3db0df3689d"
+  },
+  {
+    "path": "assets/plots/01_dataset_overview.png",
+    "bytes": 68763,
+    "sha256": "975870d43b29bb22b49dcc9fb744582001c59b66e01ce80ad8878832fbf95144"
+  },
+  {
+    "path": "assets/plots/02_learning_curves.png",
+    "bytes": 88260,
+    "sha256": "5dee57e39a2a7e96f0ad51ddfce4914cdccced58f5ee7e846b6ce1ee3f0d3571"
+  },
+  {
+    "path": "assets/plots/03_test_evaluation.png",
+    "bytes": 73992,
+    "sha256": "8fa285d75c5d0a74e87d7c914cdaedb349da1053b790220dbf4fab2292003b7b"
+  },
+  {
+    "path": "models/feature_scaler.joblib",
+    "bytes": 1328,
+    "sha256": "17a8844705ec264ecc128d18d95bd3af193f6a9d2afec805000d437d89dcea4f"
+  },
+  {
+    "path": "models/gb_classifier.joblib",
+    "bytes": 429352,
+    "sha256": "c9bda9363169e7edadf1ea8b7d767c6df7292b69e764c1a0402e7d73b9fdfb36"
+  },
+  {
+    "path": "models/logreg_balanced.joblib",
+    "bytes": 1119,
+    "sha256": "f6914f4f6e7840f9be79484d553325073864ec3dc8faac1c680c1b9df2a9067d"
+  },
+  {
+    "path": "models/mlp_pytorch.pt",
+    "bytes": 23819,
+    "sha256": "e8c7e8105881c0de15219b151ce4032f1bc030fd2c3b1a2a408f8704e28dc958"
+  },
+  {
+    "path": "models/model_metadata.json",
+    "bytes": 2020,
+    "sha256": "f4324ed6b575f5cf32628f9de5b4303305661ab139da21ccfaa6a165016a10a8"
+  },
+  {
+    "path": "models/payment_delay_predictor.onnx",
+    "bytes": 194274,
+    "sha256": "ec99549fa868d8b321901d698d1beb50e49857c5e84b927b410ddd7b549b2139"
+  },
+  {
+    "path": "models/rf_classifier.joblib",
+    "bytes": 20731865,
+    "sha256": "d6ba7681ca8134d09cc2b4eb99985b68f1f1459b2c953a651b293bf03efbf442"
+  },
+  {
+    "path": "models/sample_accounts.json",
+    "bytes": 4144,
+    "sha256": "541164afad4bac3fc0646c0a3b2534cfd3f7df7e48f5481916de2d1fd9f56581"
+  },
+  {
+    "path": "reports/auxiliary_sources_audit.json",
+    "bytes": 2904,
+    "sha256": "8f325b5cc3fef065bf5f4c91321e44a945cf84359543b156767dd67e7152c9bb"
+  },
+  {
+    "path": "reports/dataset_audit.json",
+    "bytes": 668,
+    "sha256": "be11513f32c841e7f08333224b87a8cba7e304cfc16e12a98c4936b7fc63b5fb"
+  },
+  {
+    "path": "reports/experiment_config.json",
+    "bytes": 736,
+    "sha256": "c174f4b666503a197db0ae849ce4194b595ae1ef23b352063ba01d0942f5df48"
+  },
+  {
+    "path": "reports/history_mlp_pytorch.csv",
+    "bytes": 3879,
+    "sha256": "cf32d955fad6ca9903a2b9cf5d185e65c5c33c533c5aa0ddb47cb00b3b565e66"
+  },
+  {
+    "path": "reports/leakage_audit.json",
+    "bytes": 290,
+    "sha256": "d7aca925665a093b8b1106179437828640cb05eca235d4519a21c7f550ca9a54"
+  },
+  {
+    "path": "reports/onnx_validation.json",
+    "bytes": 207,
+    "sha256": "6f9ae5f725e410c5cd5137c95bb3b62814113cf11090ea048662527b3ce71fda"
+  },
+  {
+    "path": "reports/split_summary.csv",
+    "bytes": 99,
+    "sha256": "fd2f579627141b96c5ba5bca1845c1c1ee0490867037f9d0a573526d73fe1829"
+  },
+  {
+    "path": "reports/test_errors_top.csv",
+    "bytes": 926,
+    "sha256": "63b9b8f7f3e6b0bce19f426dfa13874a7318ac0ef409b77f85a76b257e43d79d"
+  },
+  {
+    "path": "reports/test_metrics.json",
+    "bytes": 1368,
+    "sha256": "a56f4c2ab2d5012697b4cdfe861fdf40c47105d79983ebb0a06db831e464d11e"
+  },
+  {
+    "path": "reports/test_per_class_metrics.csv",
+    "bytes": 118,
+    "sha256": "a223b8b6a9d4d0596eb7262e104b25463b9a46e967ee59c6df2458bab716521f"
+  },
+  {
+    "path": "reports/validation_comparison.csv",
+    "bytes": 799,
+    "sha256": "9231f331ac31cab2e0f7d14e27ee81fcafc36262e00df701034fabf2e2b00052"
+  },
+  {
+    "path": "reports/validation_selection.json",
+    "bytes": 233,
+    "sha256": "1ec2572f8df093543aaeb92c813e25532de5017d66228a597a2b13e9daadd2ee"
+  }
+]

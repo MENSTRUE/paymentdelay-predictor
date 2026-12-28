@@ -1,0 +1,9 @@
+{
+  "selection_metric": "roc_auc",
+  "tie_breaker": "pr_auc",
+  "champion_model": "gb_classifier",
+  "optimal_threshold": 0.26,
+  "val_roc_auc": 0.7837873438458078,
+  "val_pr_auc": 0.5634198664767308,
+  "val_f1": 0.5416862929816297
+}

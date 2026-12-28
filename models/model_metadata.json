@@ -1,0 +1,102 @@
+{
+  "project": "Day 76 - PaymentDelay Predictor",
+  "champion_model": "gb_classifier",
+  "classes": [
+    "on_time",
+    "payment_delay"
+  ],
+  "optimal_threshold": 0.26,
+  "n_features": 29,
+  "feature_names": [
+    "LIMIT_BAL",
+    "SEX",
+    "EDUCATION",
+    "MARRIAGE",
+    "AGE",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "MAX_DELAY_MONTHS",
+    "AVG_DELAY_MONTHS",
+    "LATE_MONTHS_COUNT",
+    "UTILIZATION_RATIO",
+    "PAY_TO_BILL_RATIO",
+    "BILL_TREND"
+  ],
+  "onnx_validation": {
+    "onnx_file": "payment_delay_predictor.onnx",
+    "ir_version": 10,
+    "opset": 17,
+    "input_name": "account_features",
+    "max_abs_diff": 1.7881393432617188e-07,
+    "passed": true,
+    "median_ms_cpu": 0.0172
+  },
+  "test_metrics": {
+    "roc_auc": 0.7828840177901499,
+    "pr_auc": 0.5522212131602654,
+    "f1": 0.5466417910447762,
+    "precision": 0.5091225021720244,
+    "recall": 0.5901309164149043,
+    "balanced_acc": 0.7143281046778722,
+    "accuracy": 0.7836153161175423,
+    "threshold": 0.26
+  },
+  "top_features": [
+    {
+      "feature": "PAY_0",
+      "importance": 0.494663
+    },
+    {
+      "feature": "LATE_MONTHS_COUNT",
+      "importance": 0.103684
+    },
+    {
+      "feature": "MAX_DELAY_MONTHS",
+      "importance": 0.073052
+    },
+    {
+      "feature": "UTILIZATION_RATIO",
+      "importance": 0.040741
+    },
+    {
+      "feature": "PAY_TO_BILL_RATIO",
+      "importance": 0.032894
+    },
+    {
+      "feature": "AVG_DELAY_MONTHS",
+      "importance": 0.025946
+    },
+    {
+      "feature": "BILL_AMT1",
+      "importance": 0.021903
+    },
+    {
+      "feature": "PAY_AMT2",
+      "importance": 0.02099
+    },
+    {
+      "feature": "LIMIT_BAL",
+      "importance": 0.01899
+    },
+    {
+      "feature": "BILL_TREND",
+      "importance": 0.016937
+    }
+  ]
+}

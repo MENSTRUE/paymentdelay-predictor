@@ -1,0 +1,93 @@
+{
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-76-dataset/day76_paymentdelay_predictor",
+  "files": [
+    {
+      "file": "give_me_some_credit_150k_openml_45020.csv",
+      "size_bytes": 1618410,
+      "rows": 13272,
+      "columns": [
+        "x1",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "y"
+      ]
+    },
+    {
+      "file": "uci_credit_payment_default_42477.csv",
+      "size_bytes": 2728183,
+      "rows": 30000,
+      "columns": [
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6",
+        "x7",
+        "x8",
+        "x9",
+        "x10",
+        "x11",
+        "x12",
+        "x13",
+        "x14",
+        "x15",
+        "x16",
+        "x17",
+        "x18",
+        "x19",
+        "x20",
+        "x21",
+        "x22",
+        "x23",
+        "y"
+      ]
+    },
+    {
+      "file": "uci_german_credit_31.csv",
+      "size_bytes": 140017,
+      "rows": 1000,
+      "columns": [
+        "checking_status",
+        "duration",
+        "credit_history",
+        "purpose",
+        "credit_amount",
+        "savings_status",
+        "employment",
+        "installment_commitment",
+        "personal_status",
+        "other_parties",
+        "residence_since",
+        "property_magnitude",
+        "age",
+        "other_payment_plans",
+        "housing",
+        "existing_credits",
+        "job",
+        "num_dependents",
+        "own_telephone",
+        "foreign_worker",
+        "class"
+      ]
+    }
+  ],
+  "dataset_sources_txt": "Project : Day 76 - PaymentDelay Predictor\n================================================================\nOfficial Upstream Sources & Quick Audit:\n\n- File   : uci_credit_payment_default_42477.csv\n  URL    : https://www.openml.org/d/42477\n  Note   : UCI Default of Credit Card Clients (6-month payment delay history PAY_0..PAY_6)\n  Status : SUCCESS\n  Audit  : rows=30,000 | cols(24)=['x1', 'x2', 'x3', 'x4', 'x5', 'x6', 'x7', 'x8']... | label[y]={0: 23364, 1: 6636}\n\n- File   : uci_german_credit_31.csv\n  URL    : https://www.openml.org/d/31\n  Note   : UCI German Credit (credit history, duration, amount, payment risk)\n  Status : SUCCESS\n  Audit  : rows=1,000 | cols(21)=['checking_status', 'duration', 'credit_history', 'purpose', 'credit_amount', 'savings_status', 'employment', 'installment_commitment']... | label[class]={'good': 700, 'bad': 300}\n\n=== EXPANSION SOURCES (Day 76) ===\n\n- File   : give_me_some_credit_150k_openml_45020.csv\n  URL    : https://www.openml.org/d/45020\n  Note   : 150k credit payment delay records (30-59d, 60-89d, 90+d past due)\n  Status : SUCCESS\n  Audit  : rows=13,272 | cols(21)=['x1', 'x5', 'x6', 'x7', 'x8', 'x9']...\n"
+}

@@ -1,0 +1,4 @@
+split,n_rows,delay_pos,delay_rate
+train,20960,4635,0.2211
+val,4492,994,0.2213
+test,4492,993,0.2211

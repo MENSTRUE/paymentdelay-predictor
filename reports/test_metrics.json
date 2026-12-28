@@ -1,0 +1,75 @@
+{
+  "champion_model": "gb_classifier",
+  "n_test_accounts": 4492,
+  "optimal_threshold": 0.26,
+  "test_metrics": {
+    "roc_auc": 0.7828840177901499,
+    "pr_auc": 0.5522212131602654,
+    "f1": 0.5466417910447762,
+    "precision": 0.5091225021720244,
+    "recall": 0.5901309164149043,
+    "balanced_acc": 0.7143281046778722,
+    "accuracy": 0.7836153161175423,
+    "threshold": 0.26
+  },
+  "roc_auc_ci95": [
+    0.766607,
+    0.798594
+  ],
+  "confusion_matrix": [
+    [
+      2934,
+      565
+    ],
+    [
+      407,
+      586
+    ]
+  ],
+  "classes": [
+    "on_time",
+    "payment_delay"
+  ],
+  "top_features": [
+    {
+      "feature": "PAY_0",
+      "importance": 0.494663
+    },
+    {
+      "feature": "LATE_MONTHS_COUNT",
+      "importance": 0.103684
+    },
+    {
+      "feature": "MAX_DELAY_MONTHS",
+      "importance": 0.073052
+    },
+    {
+      "feature": "UTILIZATION_RATIO",
+      "importance": 0.040741
+    },
+    {
+      "feature": "PAY_TO_BILL_RATIO",
+      "importance": 0.032894
+    },
+    {
+      "feature": "AVG_DELAY_MONTHS",
+      "importance": 0.025946
+    },
+    {
+      "feature": "BILL_AMT1",
+      "importance": 0.021903
+    },
+    {
+      "feature": "PAY_AMT2",
+      "importance": 0.02099
+    },
+    {
+      "feature": "LIMIT_BAL",
+      "importance": 0.01899
+    },
+    {
+      "feature": "BILL_TREND",
+      "importance": 0.016937
+    }
+  ]
+}
